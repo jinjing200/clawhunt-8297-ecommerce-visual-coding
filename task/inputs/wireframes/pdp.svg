@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1400" font-family="sans-serif">
+<rect width="1280" height="1400" fill="#FFFFFF"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#1F1B16">商品详情 wireframe（≥1280 桌面）</text>
+<rect x="40" y="80" width="1200" height="64" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="110" font-size="18" fill="#4A443C">Header</text>
+<rect x="40" y="168" width="1200" height="32" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="198" font-size="18" fill="#4A443C">面包屑：首页 / 手冲器具 / 山雾细口手冲壶</text>
+<rect x="40" y="220" width="560" height="560" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="250" font-size="18" fill="#4A443C">Gallery：主图 + 3 张缩略图（键盘左右切换）</text>
+<rect x="640" y="220" width="600" height="120" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="654" y="250" font-size="18" fill="#4A443C">标题 + 副标题 + 评分/标签</text>
+<rect x="640" y="356" width="600" height="64" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="654" y="386" font-size="18" fill="#4A443C">价格（随变体联动）</text>
+<rect x="640" y="436" width="600" height="92" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="654" y="466" font-size="18" fill="#4A443C">颜色（swatch 单选组，左右键移动）/ 规格（chip 单选组）</text>
+<rect x="640" y="544" width="600" height="64" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="654" y="574" font-size="18" fill="#4A443C">数量步进器（1–min(10,库存)）+ 库存提示</text>
+<rect x="640" y="624" width="600" height="64" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="654" y="654" font-size="18" fill="#4A443C">主按钮：加入购物车</text>
+<rect x="640" y="704" width="600" height="76" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="654" y="734" font-size="18" fill="#4A443C">服务承诺三条</text>
+<rect x="40" y="820" width="1200" height="220" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="850" font-size="18" fill="#4A443C">描述 + 规格表</text>
+<rect x="40" y="1060" width="1200" height="40" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="1090" font-size="18" fill="#4A443C">相关推荐</text>
+<rect x="40" y="1108" width="285" height="240" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="1138" font-size="18" fill="#4A443C">相关 1</text>
+<rect x="345" y="1108" width="285" height="240" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="359" y="1138" font-size="18" fill="#4A443C">相关 2</text>
+<rect x="650" y="1108" width="285" height="240" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="664" y="1138" font-size="18" fill="#4A443C">相关 3</text>
+<rect x="945" y="1108" width="285" height="240" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="959" y="1138" font-size="18" fill="#4A443C">相关 4</text>
+</svg>

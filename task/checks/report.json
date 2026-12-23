@@ -1,0 +1,402 @@
+{
+  "task_no": "00018",
+  "generated_at": "2026-12-23T22:04:11+0800",
+  "passed": 53,
+  "total": 53,
+  "by_group": {
+    "tree": {
+      "pass": 4,
+      "fail": 0
+    },
+    "tokens": {
+      "pass": 6,
+      "fail": 0
+    },
+    "functional": {
+      "pass": 23,
+      "fail": 0
+    },
+    "quant": {
+      "pass": 8,
+      "fail": 0
+    },
+    "visual": {
+      "pass": 12,
+      "fail": 0
+    }
+  },
+  "visual_tolerance": 0.002,
+  "checks": [
+    {
+      "group": "tree",
+      "id": "A1",
+      "name": "四部分文件齐全（原始需求/输入素材/参考成品/rubric/校验脚本）",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "group": "tree",
+      "id": "A2",
+      "name": "reference/data 与 inputs 数据字节一致（防止两份数据漂移）",
+      "ok": true,
+      "detail": "catalog.json:same pricing_rules.json:same"
+    },
+    {
+      "group": "tree",
+      "id": "A3",
+      "name": "meta.json 题号/场景与全文件 sha256 对得上",
+      "ok": true,
+      "detail": "files=46 bad=[] task_no=00018 scene=电商店铺"
+    },
+    {
+      "group": "tree",
+      "id": "A4",
+      "name": "参考成品零外链资源（可离线/静态托管）",
+      "ok": true,
+      "detail": "external=[]"
+    },
+    {
+      "group": "tokens",
+      "id": "D1",
+      "name": "容器最大宽度 1200px",
+      "ok": true,
+      "detail": "1200px"
+    },
+    {
+      "group": "tokens",
+      "id": "D2",
+      "name": "Header 高度 64px",
+      "ok": true,
+      "detail": "64.0"
+    },
+    {
+      "group": "tokens",
+      "id": "D3",
+      "name": "正文 16px / 主色 #2F5D50",
+      "ok": true,
+      "detail": "16px #2F5D50"
+    },
+    {
+      "group": "tokens",
+      "id": "D4",
+      "name": "主按钮最小高度 ≥44px",
+      "ok": true,
+      "detail": "44px"
+    },
+    {
+      "group": "tokens",
+      "id": "D5",
+      "name": "商品网格列数 1 / 2 / 4（360 / 768 / 1280）",
+      "ok": true,
+      "detail": "{\"360\": 1, \"768\": 2, \"1280\": 4}"
+    },
+    {
+      "group": "tokens",
+      "id": "D6",
+      "name": "对比度：主按钮文字 ≥4.5:1、正文 ≥7:1",
+      "ok": true,
+      "detail": "btn=5.56 body=16.02 muted=rgb(107, 98, 87)"
+    },
+    {
+      "group": "functional",
+      "id": "F1",
+      "name": "首页：主标题/4 张推荐卡/3 个品类入口/单一 h1",
+      "ok": true,
+      "detail": "cards=['mist-kettle-600', 'ridge-dripper-v2', 'nightfall-grinder', 'yunling-ethiopia'] cats=3 h1=1"
+    },
+    {
+      "group": "functional",
+      "id": "F2",
+      "name": "页面语义地标 header/main/footer 齐备",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "functional",
+      "id": "F3",
+      "name": "Skip link 是第一个可聚焦元素",
+      "ok": true,
+      "detail": "skip-link"
+    },
+    {
+      "group": "functional",
+      "id": "F4",
+      "name": "路由跳转后标题更新且焦点移到 main",
+      "ok": true,
+      "detail": "title=商品列表 · 晨汐器物 TIDEWARE focus=main"
+    },
+    {
+      "group": "functional",
+      "id": "F5",
+      "name": "分类页：计数文案、价格升降序、筛选写入可分享的 URL",
+      "ok": true,
+      "detail": "count=2 件商品 desc=['yunling-ethiopia', 'roast-blend-no1'] asc=['roast-blend-no1', 'yunling-ethiopia']"
+    },
+    {
+      "group": "functional",
+      "id": "F6",
+      "name": "空态：0 件提示 + 清除筛选恢复",
+      "ok": true,
+      "detail": "cnt0=0 件商品 n_after=4 hash=#/c/gear"
+    },
+    {
+      "group": "functional",
+      "id": "F7",
+      "name": "详情页：换规格/颜色价格联动，缺货规格禁用加购",
+      "ok": true,
+      "detail": "p0=26800 p1=29800 p2=29800 p3=29800 disabled=True note=现货 14 件|该规格暂时缺货"
+    },
+    {
+      "group": "functional",
+      "id": "F8",
+      "name": "颜色单选组：方向键移动选中项并保持焦点（roving tabindex）",
+      "ok": true,
+      "detail": "checked=墨黑 focused=墨黑 tabindex=0"
+    },
+    {
+      "group": "functional",
+      "id": "F9",
+      "name": "颜色单选组：左方向键回到上一项",
+      "ok": true,
+      "detail": "雾白"
+    },
+    {
+      "group": "functional",
+      "id": "F10",
+      "name": "数量步进器上限 = min(10, 库存)=6",
+      "ok": true,
+      "detail": "value=6 inc_disabled=True"
+    },
+    {
+      "group": "functional",
+      "id": "F11",
+      "name": "加购计数、刷新后保持（localStorage）、抽屉合计=契约现算值",
+      "ok": true,
+      "detail": "badge=2 drawer_total=60981 expected=60981"
+    },
+    {
+      "group": "functional",
+      "id": "F12",
+      "name": "迷你购物车：Tab 焦点锁在对话框内，Esc 关闭并归还焦点",
+      "ok": true,
+      "detail": "inside=True focus=mini-cart-open"
+    },
+    {
+      "group": "functional",
+      "id": "F13",
+      "name": "购物车：行数量增减与移除后金额随契约重算",
+      "ok": true,
+      "detail": "lines=4/3 total_after_inc=89253 expected=89253"
+    },
+    {
+      "group": "functional",
+      "id": "F14",
+      "name": "清空购物车后显示空态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "group": "functional",
+      "id": "F15",
+      "name": "优惠券：未达门槛/不存在各有提示；大小写与空格容错；未达门槛时优惠为 0",
+      "ok": true,
+      "detail": "m1=未达该券的使用门槛 m2=券码不存在，请检查后重试 c=0/0"
+    },
+    {
+      "group": "functional",
+      "id": "F16",
+      "name": "FREESHIP 在加急配送下不生效并给出专用提示，运费=加急+偏远",
+      "ok": true,
+      "detail": "msg=该券仅用于标准配送，当前已选加急配送，未生效 off=0 ship=4500"
+    },
+    {
+      "group": "functional",
+      "id": "F17",
+      "name": "结算：空表单提交 → 错误摘要列出 5 项、手机号 aria-invalid=true、焦点落到首个出错字段",
+      "ok": true,
+      "detail": "errors=5 invalid=true focus=f-name"
+    },
+    {
+      "group": "functional",
+      "id": "F18",
+      "name": "错误摘要里的链接把焦点送到对应字段",
+      "ok": true,
+      "detail": "f-phone"
+    },
+    {
+      "group": "functional",
+      "id": "F19",
+      "name": "格式校验：手机号/邮编格式错误被拦下（2 项）",
+      "ok": true,
+      "detail": "['请填写正确的 11 位手机号', '邮编应为 6 位数字']"
+    },
+    {
+      "group": "functional",
+      "id": "F20",
+      "name": "通过校验后下单：订单页金额=契约现算值、购物车清空、订单号可回读",
+      "ok": true,
+      "detail": "total=102340 expected=102340 id=TW-20261223-8FO2 badge=0"
+    },
+    {
+      "group": "functional",
+      "id": "F21",
+      "name": "订单页刷新后仍在（深链可回读）",
+      "ok": true,
+      "detail": "TW-20261223-8FO2"
+    },
+    {
+      "group": "functional",
+      "id": "F22",
+      "name": "深链直达详情、未知路由 404、窄屏汉堡菜单开合（Esc 关闭）",
+      "ok": true,
+      "detail": "title=山脊滤杯 V2 404=1 toggle=True opened=true closed=True"
+    },
+    {
+      "group": "functional",
+      "id": "F23",
+      "name": "所有 img 有 alt；所有表单控件有 label 关联",
+      "ok": true,
+      "detail": "img_without_alt=0 unlabeled=0"
+    },
+    {
+      "group": "quant",
+      "id": "Q-C1",
+      "name": "C1：单件，无折扣，标准运费",
+      "ok": true,
+      "detail": "全部一致 total=11874"
+    },
+    {
+      "group": "quant",
+      "id": "Q-C2",
+      "name": "C2：阶梯+器具满减+NEW15+金卡+标准免邮",
+      "ok": true,
+      "detail": "全部一致 total=102340"
+    },
+    {
+      "group": "quant",
+      "id": "Q-C3",
+      "name": "C3：FREESHIP 低于免邮门槛",
+      "ok": true,
+      "detail": "全部一致 total=9745"
+    },
+    {
+      "group": "quant",
+      "id": "Q-C4",
+      "name": "C4：偏远+加急，FREESHIP 不生效",
+      "ok": true,
+      "detail": "全部一致 total=63704"
+    },
+    {
+      "group": "quant",
+      "id": "Q-C5",
+      "name": "C5：SPOON20 满减跨类目，银卡",
+      "ok": true,
+      "detail": "全部一致 total=47027"
+    },
+    {
+      "group": "quant",
+      "id": "Q-C6",
+      "name": "C6：NEW15 未达门槛",
+      "ok": true,
+      "detail": "全部一致 total=9302"
+    },
+    {
+      "group": "quant",
+      "id": "Q-C7",
+      "name": "C7：咖啡豆 3 件 9 折 + 满 150 减 15",
+      "ok": true,
+      "detail": "全部一致 total=25576"
+    },
+    {
+      "group": "quant",
+      "id": "Q-C8",
+      "name": "C8：多行税费分摊（器具/杯具/咖啡豆混合）",
+      "ok": true,
+      "detail": "全部一致 total=70166"
+    },
+    {
+      "group": "visual",
+      "id": "V-home-360",
+      "name": "截图与基线一致（home @ 360px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/1735560 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-home-768",
+      "name": "截图与基线一致（home @ 768px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/2148864 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-home-1280",
+      "name": "截图与基线一致（home @ 1280px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/2556160 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-pdp-360",
+      "name": "截图与基线一致（pdp @ 360px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/2208600 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-pdp-768",
+      "name": "截图与基线一致（pdp @ 768px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/2727936 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-pdp-1280",
+      "name": "截图与基线一致（pdp @ 1280px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/3302400 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-cart-360",
+      "name": "截图与基线一致（cart @ 360px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/605880 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-cart-768",
+      "name": "截图与基线一致（cart @ 768px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/909312 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-cart-1280",
+      "name": "截图与基线一致（cart @ 1280px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/1428480 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-checkout-360",
+      "name": "截图与基线一致（checkout @ 360px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/799920 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-checkout-768",
+      "name": "截图与基线一致（checkout @ 768px）",
+      "ok": true,
+      "detail": "diff=0.0000% (0/1033728 px) size_ok=True tol=0.20%"
+    },
+    {
+      "group": "visual",
+      "id": "V-checkout-1280",
+      "name": "截图与基线一致（checkout @ 1280px）",
+      "ok": true,
+      "detail": "diff=0.0026% (42/1628160 px) size_ok=True tol=0.20%"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "addresses": [
+    {
+      "id": "a1",
+      "name": "林小满",
+      "phone": "13800138000",
+      "province": "浙江",
+      "city": "杭州",
+      "detail": "西湖区文三路 88 号 3 幢 502 室",
+      "postal": "310012",
+      "remote": false
+    },
+    {
+      "id": "a2",
+      "name": "周远",
+      "phone": "18612345678",
+      "province": "新疆",
+      "city": "乌鲁木齐",
+      "detail": "天山区解放北路 12 号 2 单元 901",
+      "postal": "830001",
+      "remote": true
+    },
+    {
+      "id": "a3",
+      "name": "陆青",
+      "phone": "15966668888",
+      "province": "西藏",
+      "city": "拉萨",
+      "detail": "城关区北京东路 5 号",
+      "postal": "850000",
+      "remote": true
+    },
+    {
+      "id": "a4",
+      "name": "陈默",
+      "phone": "13700009999",
+      "province": "上海",
+      "city": "上海",
+      "detail": "徐汇区漕溪北路 100 号 1201",
+      "postal": "200030",
+      "remote": false
+    }
+  ],
+  "invalid_addresses": [
+    {
+      "why": "手机号段非法",
+      "name": "测试",
+      "phone": "12345678901",
+      "province": "浙江",
+      "city": "杭州",
+      "detail": "西湖区文三路 88 号",
+      "postal": "310012"
+    },
+    {
+      "why": "详细地址过短",
+      "name": "测试",
+      "phone": "13800138000",
+      "province": "浙江",
+      "city": "杭州",
+      "detail": "文三路",
+      "postal": "310012"
+    },
+    {
+      "why": "缺收货人",
+      "name": "",
+      "phone": "13800138000",
+      "province": "浙江",
+      "city": "杭州",
+      "detail": "西湖区文三路 88 号",
+      "postal": "310012"
+    }
+  ],
+  "cart_cases": [
+    {
+      "id": "C1",
+      "title": "单件，无折扣，标准运费",
+      "member": "regular",
+      "province": "浙江",
+      "method": "standard",
+      "coupon": "",
+      "lines": [
+        {
+          "sku": "RD2-WH-01",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "阶梯+器具满减+NEW15+金卡+标准免邮",
+      "member": "gold",
+      "province": "浙江",
+      "method": "standard",
+      "coupon": "NEW15",
+      "lines": [
+        {
+          "sku": "MK600-WH-800",
+          "qty": 3
+        },
+        {
+          "sku": "RD2-GY-02",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "FREESHIP 低于免邮门槛",
+      "member": "silver",
+      "province": "浙江",
+      "method": "standard",
+      "coupon": "FREESHIP",
+      "lines": [
+        {
+          "sku": "EM380-BK",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "偏远+加急，FREESHIP 不生效",
+      "member": "regular",
+      "province": "新疆",
+      "method": "express",
+      "coupon": "FREESHIP",
+      "lines": [
+        {
+          "sku": "YL500",
+          "qty": 2
+        },
+        {
+          "sku": "CC220-CL-2",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "SPOON20 满减跨类目，银卡",
+      "member": "silver",
+      "province": "上海",
+      "method": "standard",
+      "coupon": "SPOON20",
+      "lines": [
+        {
+          "sku": "CC220-WH-2",
+          "qty": 1
+        },
+        {
+          "sku": "RB500",
+          "qty": 1
+        },
+        {
+          "sku": "DC600-CL",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "title": "NEW15 未达门槛",
+      "member": "regular",
+      "province": "浙江",
+      "method": "standard",
+      "coupon": "NEW15",
+      "lines": [
+        {
+          "sku": "RB200",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "title": "咖啡豆 3 件 9 折 + 满 150 减 15",
+      "member": "regular",
+      "province": "浙江",
+      "method": "standard",
+      "coupon": "",
+      "lines": [
+        {
+          "sku": "YL200",
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "title": "多行税费分摊（器具/杯具/咖啡豆混合）",
+      "member": "gold",
+      "province": "浙江",
+      "method": "standard",
+      "coupon": "SPOON20",
+      "lines": [
+        {
+          "sku": "MK600-WH-600",
+          "qty": 1
+        },
+        {
+          "sku": "CC220-BL-1",
+          "qty": 2
+        },
+        {
+          "sku": "YL500",
+          "qty": 1
+        },
+        {
+          "sku": "EM380-WH",
+          "qty": 1
+        }
+      ]
+    }
+  ]
+}

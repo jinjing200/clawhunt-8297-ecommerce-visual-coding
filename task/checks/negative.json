@@ -1,0 +1,68 @@
+{
+  "task_no": "00018",
+  "all_caught": true,
+  "cases": [
+    {
+      "id": "N-1",
+      "desc": "阶梯价折扣率置 0（pricing.js：tierPctFor 直接返回 0）",
+      "groups": "quant",
+      "exit_code": 1,
+      "total_checks": 8,
+      "failed_checks": [
+        "Q-C2",
+        "Q-C4",
+        "Q-C7",
+        "Q-C8"
+      ],
+      "expected_fail_hit": [
+        "Q-C2",
+        "Q-C7",
+        "Q-C8"
+      ],
+      "caught": true
+    },
+    {
+      "id": "N-2",
+      "desc": "删掉手机号校验（app.js：validateAddress 里手机号那条条件恒假）",
+      "groups": "functional",
+      "exit_code": 1,
+      "total_checks": 23,
+      "failed_checks": [
+        "F17",
+        "F18",
+        "F19"
+      ],
+      "expected_fail_hit": [
+        "F17",
+        "F19"
+      ],
+      "caught": true
+    },
+    {
+      "id": "N-3",
+      "desc": "把卡片间距改小（styles.css：--space-4 16px → 4px）",
+      "groups": "visual",
+      "exit_code": 1,
+      "total_checks": 12,
+      "failed_checks": [
+        "V-home-360",
+        "V-home-768",
+        "V-home-1280",
+        "V-pdp-360",
+        "V-pdp-768",
+        "V-pdp-1280",
+        "V-cart-360",
+        "V-cart-768",
+        "V-cart-1280",
+        "V-checkout-360",
+        "V-checkout-768",
+        "V-checkout-1280"
+      ],
+      "expected_fail_hit": [
+        "visual"
+      ],
+      "caught": true
+    }
+  ],
+  "conclusion": "3 个负例全部被 rubric 判不通过：rubric 有区分力"
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1400" font-family="sans-serif">
+<rect width="1280" height="1400" fill="#FFFFFF"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#1F1B16">首页 wireframe（≥1280 桌面）</text>
+<rect x="40" y="80" width="1200" height="64" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="110" font-size="18" fill="#4A443C">Header：品牌 / 导航（器具·杯具·咖啡豆）/ 搜索 / 购物车按钮（角标）</text>
+<rect x="40" y="168" width="1200" height="340" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="198" font-size="18" fill="#4A443C">Hero：主标题 + 副标题 + 两个按钮 + 右侧装饰插画</text>
+<rect x="40" y="532" width="380" height="96" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="562" font-size="18" fill="#4A443C">品类卡 1</text>
+<rect x="450" y="532" width="380" height="96" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="464" y="562" font-size="18" fill="#4A443C">品类卡 2</text>
+<rect x="860" y="532" width="380" height="96" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="874" y="562" font-size="18" fill="#4A443C">品类卡 3</text>
+<rect x="40" y="656" width="1200" height="40" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="686" font-size="18" fill="#4A443C">横幅：满 ¥199 标准配送免运费 · 新客码 NEW15</text>
+<rect x="40" y="720" width="1200" height="40" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="750" font-size="18" fill="#4A443C">区块标题：店长推荐</text>
+<rect x="40" y="776" width="285" height="420" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="806" font-size="18" fill="#4A443C">商品卡 1</text>
+<rect x="345" y="776" width="285" height="420" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="359" y="806" font-size="18" fill="#4A443C">商品卡 2</text>
+<rect x="650" y="776" width="285" height="420" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="664" y="806" font-size="18" fill="#4A443C">商品卡 3</text>
+<rect x="945" y="776" width="285" height="420" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="959" y="806" font-size="18" fill="#4A443C">商品卡 4</text>
+<rect x="40" y="1230" width="1200" height="120" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="1260" font-size="18" fill="#4A443C">Footer：演示声明 / 链接</text>
+</svg>

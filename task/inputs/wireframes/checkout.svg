@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1400" font-family="sans-serif">
+<rect width="1280" height="1400" fill="#FFFFFF"/>
+<text x="40" y="46" font-size="24" font-weight="700" fill="#1F1B16">结算 wireframe（≥1280 桌面）</text>
+<rect x="40" y="80" width="1200" height="64" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="110" font-size="18" fill="#4A443C">Header（结算页隐藏购物车抽屉入口）</text>
+<rect x="40" y="168" width="1200" height="32" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="198" font-size="18" fill="#4A443C">步骤条：购物车 → 填写收货 → 完成</text>
+<rect x="40" y="220" width="760" height="700" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="250" font-size="18" fill="#4A443C">左：收货表单（收货人/手机/省/市/详细地址/邮编 + 配送方式 + 会员等级）；错误摘要置顶</text>
+<rect x="830" y="220" width="410" height="520" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="844" y="250" font-size="18" fill="#4A443C">右：订单摘要（行项目 + 8 行金额明细 + 合计 + 提交按钮）</text>
+<rect x="830" y="760" width="410" height="160" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="844" y="790" font-size="18" fill="#4A443C">优惠券输入 + 应用按钮 + 提示（成功/未达门槛/不存在）</text>
+<rect x="40" y="952" width="1200" height="120" rx="10" fill="#F4F1EC" stroke="#9A9186" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="54" y="982" font-size="18" fill="#4A443C">Footer</text>
+</svg>

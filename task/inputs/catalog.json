@@ -1,0 +1,480 @@
+{
+  "brand": "晨汐器物 TIDEWARE",
+  "currency": "CNY",
+  "synthetic": true,
+  "categories": [
+    {
+      "slug": "gear",
+      "name": "手冲器具",
+      "tagline": "壶、滤杯、磨与分享壶"
+    },
+    {
+      "slug": "cups",
+      "name": "杯具",
+      "tagline": "每天握在手里的那一只"
+    },
+    {
+      "slug": "beans",
+      "name": "咖啡豆",
+      "tagline": "小批烘焙，按周上新"
+    }
+  ],
+  "products": [
+    {
+      "id": "p01",
+      "slug": "mist-kettle-600",
+      "name": "山雾细口手冲壶",
+      "category": "gear",
+      "base_price_cents": 26800,
+      "tiered": true,
+      "featured": true,
+      "badge": "店长推荐",
+      "subtitle": "600 / 800ml · 细口稳流 · 哑光釉面",
+      "description": "细口壶嘴做了 6mm 收口，低水位也好控流；壶身哑光釉面，握柄留了两指宽的隔热空隙。600ml 适合一人份，800ml 适合一次冲两杯。",
+      "specs": [
+        [
+          "材质",
+          "304 不锈钢内胆 + 哑光釉面外层"
+        ],
+        [
+          "壶嘴口径",
+          "6 mm"
+        ],
+        [
+          "适用热源",
+          "电磁炉 / 电陶炉（不含明火直烧）"
+        ],
+        [
+          "净重",
+          "600ml 约 480g / 800ml 约 560g"
+        ]
+      ],
+      "variants": [
+        {
+          "sku": "MK600-WH-600",
+          "color": "雾白",
+          "color_hex": "#E8E4DA",
+          "size": "600ml",
+          "price_delta_cents": 0,
+          "stock": 14
+        },
+        {
+          "sku": "MK600-WH-800",
+          "color": "雾白",
+          "color_hex": "#E8E4DA",
+          "size": "800ml",
+          "price_delta_cents": 3000,
+          "stock": 6
+        },
+        {
+          "sku": "MK600-BK-600",
+          "color": "墨黑",
+          "color_hex": "#232323",
+          "size": "600ml",
+          "price_delta_cents": 0,
+          "stock": 9
+        },
+        {
+          "sku": "MK600-BK-800",
+          "color": "墨黑",
+          "color_hex": "#232323",
+          "size": "800ml",
+          "price_delta_cents": 3000,
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "slug": "ridge-dripper-v2",
+      "name": "山脊滤杯 V2",
+      "category": "gear",
+      "base_price_cents": 9800,
+      "tiered": true,
+      "featured": true,
+      "badge": null,
+      "subtitle": "01 / 02 号 · 螺旋导流筋 · 陶瓷",
+      "description": "内壁 12 条螺旋导流筋，排气更顺；底部单孔加大，流速比 V1 快约 15%。01 号适合 1–2 杯，02 号适合 2–4 杯。",
+      "specs": [
+        [
+          "材质",
+          "高温瓷"
+        ],
+        [
+          "导流筋",
+          "12 条螺旋"
+        ],
+        [
+          "适用滤纸",
+          "01 号 / 02 号锥形滤纸"
+        ],
+        [
+          "洗碗机",
+          "可"
+        ]
+      ],
+      "variants": [
+        {
+          "sku": "RD2-WH-01",
+          "color": "陶瓷白",
+          "color_hex": "#F4F1EC",
+          "size": "01 号",
+          "price_delta_cents": 0,
+          "stock": 20
+        },
+        {
+          "sku": "RD2-WH-02",
+          "color": "陶瓷白",
+          "color_hex": "#F4F1EC",
+          "size": "02 号",
+          "price_delta_cents": 1000,
+          "stock": 20
+        },
+        {
+          "sku": "RD2-GY-01",
+          "color": "炭灰",
+          "color_hex": "#5B5F63",
+          "size": "01 号",
+          "price_delta_cents": 0,
+          "stock": 11
+        },
+        {
+          "sku": "RD2-GY-02",
+          "color": "炭灰",
+          "color_hex": "#5B5F63",
+          "size": "02 号",
+          "price_delta_cents": 1000,
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "slug": "nightfall-grinder",
+      "name": "夜航手摇磨豆机",
+      "category": "gear",
+      "base_price_cents": 42800,
+      "tiered": false,
+      "featured": true,
+      "badge": "新品",
+      "subtitle": "38mm 六芯大刀盘 · 外置调节 60 档",
+      "description": "菱形刀盘 38mm，外置调节环 60 档，手冲从 18 档到 36 档都能覆盖。双轴承定中，摇起来不晃。",
+      "specs": [
+        [
+          "刀盘",
+          "38mm 六芯合金刀盘"
+        ],
+        [
+          "调节",
+          "外置 60 档，每档约 33µm"
+        ],
+        [
+          "轴承",
+          "双滚珠定中"
+        ],
+        [
+          "净重",
+          "约 520g"
+        ]
+      ],
+      "variants": [
+        {
+          "sku": "NG-BK-STD",
+          "color": "曜黑",
+          "color_hex": "#1E1E20",
+          "size": "标准",
+          "price_delta_cents": 0,
+          "stock": 8
+        },
+        {
+          "sku": "NG-SV-STD",
+          "color": "砂银",
+          "color_hex": "#B9BDC2",
+          "size": "标准",
+          "price_delta_cents": 0,
+          "stock": 5
+        },
+        {
+          "sku": "NG-MOSS-STD",
+          "color": "苔绿",
+          "color_hex": "#4F6B57",
+          "size": "标准",
+          "price_delta_cents": 0,
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "slug": "decanter-600",
+      "name": "澄光分享壶",
+      "category": "gear",
+      "base_price_cents": 15800,
+      "tiered": false,
+      "featured": false,
+      "badge": null,
+      "subtitle": "600ml · 高硼硅玻璃 · 刻度线",
+      "description": "高硼硅玻璃，耐冷热冲击；壶身单侧刻度 200/400/600ml，可直接上桌。",
+      "specs": [
+        [
+          "材质",
+          "高硼硅玻璃"
+        ],
+        [
+          "容量",
+          "600 ml"
+        ],
+        [
+          "耐温",
+          "-20℃ 至 150℃"
+        ],
+        [
+          "洗碗机",
+          "可"
+        ]
+      ],
+      "variants": [
+        {
+          "sku": "DC600-CL",
+          "color": "透明",
+          "color_hex": "#DDEAF0",
+          "size": "标准",
+          "price_delta_cents": 0,
+          "stock": 16
+        },
+        {
+          "sku": "DC600-SM",
+          "color": "烟灰",
+          "color_hex": "#6E7A80",
+          "size": "标准",
+          "price_delta_cents": 0,
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": "p05",
+      "slug": "cloud-cup-220",
+      "name": "云朵杯 220ml",
+      "category": "cups",
+      "base_price_cents": 6800,
+      "tiered": true,
+      "featured": false,
+      "badge": null,
+      "subtitle": "220ml · 单只 / 两只装 · 三色",
+      "description": "杯口外翻，杯壁 2.5mm，拿铁和手冲都装得下。陶土色为限定釉，每只会有细微窑变。",
+      "specs": [
+        [
+          "容量",
+          "220 ml"
+        ],
+        [
+          "材质",
+          "炻器"
+        ],
+        [
+          "杯口直径",
+          "82 mm"
+        ],
+        [
+          "洗碗机",
+          "可，建议手洗"
+        ]
+      ],
+      "variants": [
+        {
+          "sku": "CC220-WH-1",
+          "color": "雪白",
+          "color_hex": "#F4F1EC",
+          "size": "单只",
+          "price_delta_cents": 0,
+          "stock": 30
+        },
+        {
+          "sku": "CC220-WH-2",
+          "color": "雪白",
+          "color_hex": "#F4F1EC",
+          "size": "两只装",
+          "price_delta_cents": 5800,
+          "stock": 12
+        },
+        {
+          "sku": "CC220-BL-1",
+          "color": "雾蓝",
+          "color_hex": "#A9BFD2",
+          "size": "单只",
+          "price_delta_cents": 0,
+          "stock": 18
+        },
+        {
+          "sku": "CC220-BL-2",
+          "color": "雾蓝",
+          "color_hex": "#A9BFD2",
+          "size": "两只装",
+          "price_delta_cents": 5800,
+          "stock": 6
+        },
+        {
+          "sku": "CC220-CL-1",
+          "color": "陶土",
+          "color_hex": "#B5714E",
+          "size": "单只",
+          "price_delta_cents": 800,
+          "stock": 9
+        },
+        {
+          "sku": "CC220-CL-2",
+          "color": "陶土",
+          "color_hex": "#B5714E",
+          "size": "两只装",
+          "price_delta_cents": 6600,
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "id": "p06",
+      "slug": "ember-mug-380",
+      "name": "炉火马克杯 380ml",
+      "category": "cups",
+      "base_price_cents": 8800,
+      "tiered": false,
+      "featured": false,
+      "badge": null,
+      "subtitle": "380ml · 加厚杯壁 · 双色",
+      "description": "加厚 4mm 杯壁，保温更久；杯底一整圈防滑釉。",
+      "specs": [
+        [
+          "容量",
+          "380 ml"
+        ],
+        [
+          "杯壁",
+          "4 mm"
+        ],
+        [
+          "材质",
+          "炻器"
+        ],
+        [
+          "微波炉",
+          "可"
+        ]
+      ],
+      "variants": [
+        {
+          "sku": "EM380-BK",
+          "color": "炭黑",
+          "color_hex": "#2B2B2B",
+          "size": "标准",
+          "price_delta_cents": 0,
+          "stock": 13
+        },
+        {
+          "sku": "EM380-WH",
+          "color": "奶白",
+          "color_hex": "#F1E9DA",
+          "size": "标准",
+          "price_delta_cents": 0,
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "id": "p07",
+      "slug": "yunling-ethiopia",
+      "name": "云岭·耶加雪菲 浅烘",
+      "category": "beans",
+      "base_price_cents": 9200,
+      "tiered": true,
+      "featured": true,
+      "badge": "当周烘焙",
+      "subtitle": "200g / 500g · 水洗 · 浅烘",
+      "description": "合成风味描述：白花、青柠皮、红茶尾韵。周一、周四小批烘焙，下单后 48 小时内发货。",
+      "specs": [
+        [
+          "产区",
+          "云岭 高海拔地块（合成）"
+        ],
+        [
+          "处理法",
+          "水洗"
+        ],
+        [
+          "烘焙度",
+          "浅烘"
+        ],
+        [
+          "建议赏味期",
+          "烘焙后 7–30 天"
+        ]
+      ],
+      "variants": [
+        {
+          "sku": "YL200",
+          "color": "标准",
+          "color_hex": "#7A8B5A",
+          "size": "200g",
+          "price_delta_cents": 0,
+          "stock": 40
+        },
+        {
+          "sku": "YL500",
+          "color": "标准",
+          "color_hex": "#7A8B5A",
+          "size": "500g",
+          "price_delta_cents": 12800,
+          "stock": 18
+        }
+      ]
+    },
+    {
+      "id": "p08",
+      "slug": "roast-blend-no1",
+      "name": "晨汐拼配 No.1",
+      "category": "beans",
+      "base_price_cents": 7800,
+      "tiered": true,
+      "featured": false,
+      "badge": null,
+      "subtitle": "200g / 500g · 中烘 · 坚果可可",
+      "description": "合成风味描述：烤榛子、黑可可、焦糖收尾。适合手冲，也扛得住拿铁。",
+      "specs": [
+        [
+          "拼配",
+          "南美 60% + 非洲 40%（合成）"
+        ],
+        [
+          "烘焙度",
+          "中烘"
+        ],
+        [
+          "建议用途",
+          "手冲 / 意式 / 冷萃"
+        ],
+        [
+          "建议赏味期",
+          "烘焙后 7–45 天"
+        ]
+      ],
+      "variants": [
+        {
+          "sku": "RB200",
+          "color": "标准",
+          "color_hex": "#8A5A3B",
+          "size": "200g",
+          "price_delta_cents": 0,
+          "stock": 50
+        },
+        {
+          "sku": "RB500",
+          "color": "标准",
+          "color_hex": "#8A5A3B",
+          "size": "500g",
+          "price_delta_cents": 10200,
+          "stock": 22
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "version": "pricing-v2.1",
+  "currency": "CNY",
+  "order": [
+    "line_base",
+    "tier_discount",
+    "category_campaign",
+    "coupon",
+    "member_discount",
+    "shipping",
+    "tax",
+    "total"
+  ],
+  "rounding": "全部金额用整数「分」计算；每个百分比折扣按 half-up 舍入到分：round_half_up(x * pct / 100) = (x * pct + 50) // 100。汇总不再二次舍入。",
+  "tiers": {
+    "min_qty_to_pct": {
+      "2": 5,
+      "3": 10
+    },
+    "note": "按同一 SKU 的行数量取档；只对 product.tiered=true 的商品生效；line_promo = round_half_up(line_base * pct / 100)。"
+  },
+  "campaigns": {
+    "gear": {
+      "threshold_cents": 30000,
+      "off_cents": 3000,
+      "label": "手冲器具满 ¥300 减 ¥30"
+    },
+    "beans": {
+      "threshold_cents": 15000,
+      "off_cents": 1500,
+      "label": "咖啡豆满 ¥150 减 ¥15"
+    },
+    "cups": {
+      "threshold_cents": 20000,
+      "off_cents": 2000,
+      "label": "杯具满 ¥200 减 ¥20"
+    }
+  },
+  "campaign_note": "按类目内「阶梯价后金额」合计判断门槛；每个类目每单最多减一次；不同类目分别判断、分别叠加。",
+  "coupons": [
+    {
+      "code": "NEW15",
+      "type": "percent",
+      "pct": 15,
+      "cap_cents": 4000,
+      "min_spend_cents": 19900,
+      "label": "新客 85 折（满 ¥199 可用，最高减 ¥40）"
+    },
+    {
+      "code": "SPOON20",
+      "type": "fixed",
+      "off_cents": 2000,
+      "min_spend_cents": 12000,
+      "label": "满 ¥120 减 ¥20"
+    },
+    {
+      "code": "FREESHIP",
+      "type": "free_standard_shipping",
+      "min_spend_cents": 0,
+      "label": "标准配送免运费（不与加急同用）"
+    }
+  ],
+  "coupon_note": "门槛 min_spend 按「品类满减后金额」（= Σ阶梯价后金额 − Σ品类满减）判断；percent 券 off = min(cap, round_half_up(base * pct / 100))；fixed 券 off = min(off, base)；只收一个券码，大写去空格后匹配；不存在 / 未达门槛 / 已免运费仍输入百分券等情形要给出不同提示。",
+  "member_tiers": [
+    {
+      "code": "regular",
+      "label": "普通会员",
+      "pct": 0
+    },
+    {
+      "code": "silver",
+      "label": "银卡会员",
+      "pct": 2
+    },
+    {
+      "code": "gold",
+      "label": "金卡会员",
+      "pct": 4
+    }
+  ],
+  "member_note": "member_off = round_half_up((品类满减后金额 − 券优惠) * pct / 100)。",
+  "shipping": {
+    "standard_cents": 800,
+    "express_cents": 2000,
+    "free_standard_threshold_cents": 19900,
+    "remote_provinces": [
+      "新疆",
+      "西藏",
+      "青海",
+      "宁夏",
+      "内蒙古",
+      "甘肃",
+      "海南"
+    ],
+    "remote_surcharge_standard_cents": 1200,
+    "remote_surcharge_express_cents": 2500
+  },
+  "shipping_note": "标准配送：会员折扣后商品金额 ≥ ¥199 则基础运费 0，否则 800；券码 FREESHIP 时标准配送基础运费直接为 0。加急 2000，不参与满额免邮，也不被 FREESHIP 免除，只按加急价收。偏远省份加收：标准 +1200 / 加急 +2500。",
+  "tax": {
+    "rates_pct": {
+      "gear": 13,
+      "beans": 9,
+      "cups": 13
+    },
+    "note": "先把「订单级优惠总额」= 品类满减后金额 − 会员折扣后商品金额，按各行「阶梯价后金额」占比分摊到行（最大余数法，分到「分」，余分依次给余数最大的行，余数相同给 sku 字典序小的行）；再按类目税率对每行折后金额算 round_half_up(行折后金额 * rate / 100) 后求和。"
+  },
+  "totals": {
+    "merchandise_total": "品类满减后金额 − 券优惠 − 会员折扣",
+    "total": "会员折扣后商品金额 + 运费 + 税费"
+  },
+  "limits": {
+    "max_qty_per_line": 10,
+    "max_lines": 20
+  },
+  "error_messages": {
+    "coupon_unknown": "券码不存在，请检查后重试",
+    "coupon_min_spend": "未达该券的使用门槛",
+    "coupon_not_stackable": "该券仅用于标准配送，当前已选加急配送，未生效"
+  }
+}

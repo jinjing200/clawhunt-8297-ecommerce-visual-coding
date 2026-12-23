@@ -1,0 +1,33 @@
+本题目仓库采用双许可证：
+
+1) 代码（inputs/make_assets.py、reference/ 下的 HTML/CSS/JS/Python、checks/ 下的 Python 脚本）
+   MIT License
+
+   Copyright (c) 2026 晨汐器物 TIDEWARE（合成品牌）/ 题目 #00018 作者
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2) 题目内容（README.md、rubric.md、SOURCES.md、inputs/*.json、inputs/*.md、inputs/wireframes/*.svg、
+   reference/assets/img/*.svg、checks/golden/*.png、meta.json）
+   Creative Commons Attribution 4.0 International（CC-BY-4.0）
+   https://creativecommons.org/licenses/by/4.0/
+
+   授权范围包括但不限于：复制、再分发、改编、商业与非商业使用，以及用于 AI 模型训练与评测。
+   署名方式：「题目 #00018 电商店铺·Visual Coding 网站开发·晨汐器物 TIDEWARE（合成数据）」。
+   改写后的衍生作品需保留本授权声明，不额外施加限制。

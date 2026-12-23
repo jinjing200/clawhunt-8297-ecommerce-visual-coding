@@ -1,0 +1,62 @@
+{
+  "color": {
+    "bg": "#FAF7F2",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1ECE3",
+    "text": "#1F1B16",
+    "muted": "#6B6257",
+    "border": "#E3DCD0",
+    "primary": "#2F5D50",
+    "primaryInk": "#FFFFFF",
+    "accent": "#A94D26",
+    "sale": "#B3261E",
+    "focus": "#1A5FB4"
+  },
+  "font": {
+    "family": "'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', system-ui, sans-serif",
+    "size": {
+      "xs": 12,
+      "sm": 14,
+      "base": 16,
+      "lg": 20,
+      "xl": 28,
+      "xxl": 40
+    },
+    "lineHeight": {
+      "tight": 1.25,
+      "base": 1.6
+    }
+  },
+  "space": {
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 24,
+    "6": 32,
+    "7": 48,
+    "8": 64
+  },
+  "radius": {
+    "sm": 4,
+    "md": 8,
+    "lg": 16,
+    "pill": 999
+  },
+  "breakpoints": {
+    "sm": 480,
+    "md": 768,
+    "lg": 1280
+  },
+  "layout": {
+    "containerMax": 1200,
+    "headerHeight": 64,
+    "cardMin": 240,
+    "touchMin": 44,
+    "grid": {
+      "mobile": 1,
+      "tablet": 2,
+      "desktop": 4
+    }
+  }
+}

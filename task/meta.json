@@ -1,0 +1,113 @@
+{
+  "task_no": "00018",
+  "scene": "电商店铺",
+  "type": "Visual Coding 网站开发",
+  "difficulty": "hard",
+  "version": "pricing-v2.1",
+  "title": "晨汐器物 TIDEWARE 电商店铺（两轮改版：会员体系 + 阶梯价/满减/券/税费与结算校验）",
+  "brand": "晨汐器物 TIDEWARE（合成品牌）",
+  "synthetic": true,
+  "four_parts": {
+    "original_requirement": "README.md",
+    "inputs": "inputs/",
+    "reference_solution": "reference/",
+    "rubric": "rubric.md"
+  },
+  "entry": {
+    "serve": "python3 reference/serve.py 8000",
+    "verify": "python3 checks/verify.py",
+    "negative": "python3 checks/negative.py",
+    "regenerate_assets": "python3 inputs/make_assets.py"
+  },
+  "verify_requirements": "Python 3.9+、playwright（Python 包）、本机 Google Chrome；无 Node/npm 依赖",
+  "visual_baseline": {
+    "browser": "Google Chrome 159.0.8154.113 headless (playwright channel=chrome)",
+    "viewports": [
+      360,
+      768,
+      1280
+    ],
+    "scenes": [
+      "home",
+      "pdp",
+      "cart",
+      "checkout"
+    ],
+    "tolerance_pixel_ratio": 0.002,
+    "channel_tolerance": 8,
+    "reduced_motion": true
+  },
+  "pricing_fixture_totals_cents": {
+    "C1": 11874,
+    "C2": 102340,
+    "C3": 9745,
+    "C4": 63704,
+    "C5": 47027,
+    "C6": 9302,
+    "C7": 25576,
+    "C8": 70166
+  },
+  "license": {
+    "code": "MIT",
+    "content": "CC-BY-4.0"
+  },
+  "file_count": 46,
+  "files": {
+    "LICENSE": "56585f6ec6f32b3895ecad9744a5abc92ad83c7344d7e07dc2bdca382fbea2ee",
+    "meta-files.json": "65b879178c4ec6745a6caaddac2c1ac25be2dfd00ee8717f697f6ab2547bc9e7",
+    "SOURCES.md": "f6ea1754b088f53afb6a25bd073e4ac23232e6227623a25b12150842c31fdfc8",
+    "README.md": "a4ef1cff2f0d3ca453b1b0e86c9058eb809fc8b46e0880037ec1222d60d967af",
+    "rubric.md": "5948d005ce01bcec3fe40070929ec700a81818c6f6ee3edfd7e59deb3c182d22",
+    "checks/negative.py": "0a5a8a2d3306d825efb72a80f3d8fa65d91f45e9e75bcdfdbe655cfc0e76b70f",
+    "checks/pricing_ref.py": "222c7661b2aa7f9cb4bfa99fddc4e88aee0521acd065db41953ebe04652cac79",
+    "checks/verify.py": "fbdb4df1c33641c120547f79644f545327168d534405f14c06dc16ea01669a90",
+    "checks/pngutil.py": "163f84c139380ec6dac86b159c4dd4fb8d1ee6641ed7219f7c6901f726c33cab",
+    "checks/golden/cart-1280.png": "886f1c0afe2383a8a99c525f2fac597e705aa46d6ce6fa200ca83a475ba1f4ec",
+    "checks/golden/pdp-768.png": "88ad68bf98bccd831c5c341653cb72358f5f14afa3cc9347532a5e2e83aa34f4",
+    "checks/golden/home-768.png": "9ef89ded533956401b689e3409fdfb1cb553fb3c92c0e69dbfc9d86fe7a053f9",
+    "checks/golden/checkout-360.png": "807d3f66e32e64d36333b0c9678393fa197dcf82538bc3587d240180141e536c",
+    "checks/golden/cart-360.png": "8c5b9a8ae3ab4529066190d13e5cd741079bb9b805a10f903fe8f23966a0b0e3",
+    "checks/golden/cart-768.png": "b09a9bc4f72e81bb0a8c15d588f462064261508c6d0b0d64bcfc67d51ad59c7f",
+    "checks/golden/home-360.png": "a8e5db6a515abaf03d4224758df86e400b3fc841280cf05e1557fe201b800dbd",
+    "checks/golden/checkout-768.png": "1a096a9caaa15f0dd8b809af985f2969d27229ec2749e10a2de6a0d1c3060c61",
+    "checks/golden/home-1280.png": "28ef7c74cac3db622fdefe7bca73f098a3bbffaead020855f28e27dd3d4da67d",
+    "checks/golden/pdp-360.png": "40b27ef045476d3c5998bed714be27d8b1eb78c5420a23507ace5fbedbdb3c04",
+    "checks/golden/pdp-1280.png": "7170cd0afa0e6cc202232b69dfec87bd81041cca12aa2609e7a15b54b4c24159",
+    "checks/golden/checkout-1280.png": "dcad03a2885cb4fcc9003595dcd775678d793b30ce2bd70051c5eacc6e9d0608",
+    "reference/index.html": "c8730d44e48b614e359a1146dfc9008cb56cf33b0b5ad2c84e15efd96b377135",
+    "reference/styles.css": "c7438aedb6d085de1c7d107081e12d84e82c0fa0a3982c3d5d9c7af4d1760bd3",
+    "reference/serve.py": "6f46ffdb26bd87e8251c69814ffb92bf00b55ef069e64a9186fd0714284ca4bb",
+    "reference/README.md": "2973a212a833778ead9aff2684de35a990ade70cfcddaf9ab9fd06aefc114e3f",
+    "reference/js/app.js": "77c2124179a101da0e02c2c1acd7e4b55a6c36a979cc0c1d728fe0f3c125e00e",
+    "reference/js/pricing.js": "33495ced0d844ee26dfc5e9ec430ad9ee9673aae5550ab7fa6ab204ac581600e",
+    "reference/data/pricing_rules.json": "b85c3f36e323083f9c95ec0ffdbb53a9b2808c90ab1fcb662d9e651a9f25a86e",
+    "reference/data/catalog.json": "96fd374b8020fa8415ee2f565513d8cb4dfd890b5656145ec1bf1ac449449026",
+    "reference/assets/img/cloud-cup-220.svg": "18af50c66ba289508fcf20fb75ccd997fc8665018fe7b89e0b16d4bb01af4fac",
+    "reference/assets/img/nightfall-grinder.svg": "f5c26b9e245bf7f7282173e09eacd1f6c9db42dcd2d25307ee69d0e8182bc05f",
+    "reference/assets/img/roast-blend-no1.svg": "88968679a7a3bf29a1e3871982304313183015be1366ae1ec05f5cabac5ca7bd",
+    "reference/assets/img/ember-mug-380.svg": "1710f2129ce0802315316187013158ecee5f908afbee9ea4ebe9960c9e448614",
+    "reference/assets/img/ridge-dripper-v2.svg": "b3189a6a6582658ec7225f21dbbd46c78cfda340688b20e29cb632ee45ab3396",
+    "reference/assets/img/decanter-600.svg": "b890a6172429578278f8ede400e6642a73e828377034d70c365ddd92fbb3808e",
+    "reference/assets/img/mist-kettle-600.svg": "12827264567d2b4f78cf9f14c1ed42eee0fcbd29934f24a416974c44df75905a",
+    "reference/assets/img/yunling-ethiopia.svg": "8c9aac9042e2fbd366bafcffd007de61d70342f3807f3cb7b8f2f32195e4890d",
+    "inputs/pricing_rules.json": "b85c3f36e323083f9c95ec0ffdbb53a9b2808c90ab1fcb662d9e651a9f25a86e",
+    "inputs/copy-deck.md": "15c995a7b885b940edb5151eef5634423c8592d293f96d93c11c7130d5202596",
+    "inputs/fixtures.json": "e2ab76c93300b280372cf3ad691891801182c3cb3af9ef815e59cbf560f657e5",
+    "inputs/catalog.json": "96fd374b8020fa8415ee2f565513d8cb4dfd890b5656145ec1bf1ac449449026",
+    "inputs/make_assets.py": "b9a482210f99391d54559a673d5383334ca6e46d4f4aee9018e9511f655474c8",
+    "inputs/design-tokens.json": "23f414872a6a4132452fb93a988e9c79529d160817254278612bbe96f65f0183",
+    "inputs/wireframes/checkout.svg": "969080b33bf1c3371231773bac46b99ca632a4c42ae339eb56a855181d57237e",
+    "inputs/wireframes/home.svg": "402018f0a7a7c77d7c08dfce474d11f181ffd069b8f3e11db611b4b93c33d962",
+    "inputs/wireframes/pdp.svg": "a9007ac0013d72a3ba7d16fad1a91664cf8a56209c96829eef7e01acf7ffc857"
+  },
+  "negative": {
+    "script": "checks/negative.py",
+    "result": "checks/negative.json",
+    "cases": [
+      "N-1 阶梯价置0→定量失败",
+      "N-2 删手机号校验→功能失败",
+      "N-3 改间距→视觉失败"
+    ],
+    "all_caught": true
+  }
+}
