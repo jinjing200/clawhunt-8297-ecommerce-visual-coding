@@ -349,26 +349,21 @@ def main():
     for p in PRODUCTS:
         w("reference/assets/img/%s.svg" % p["slug"], product_svg(p))
 
-    # 清单（供 meta.json 与 check_tree.py 对照）
-    files = []
-    for base in ("inputs", "reference", "checks"):
-        d = os.path.join(ROOT, base)
-        if not os.path.isdir(d):
-            continue
-        for dp, dn, fn in os.walk(d):
-            dn[:] = [x for x in dn if x not in ("__pycache__",)]
-            for f in fn:
-                if os.path.basename(dp) == "golden" or f in ("report.json", "verification.txt", "negative.json"):
-                    continue  # 基线截图与运行产物不进 meta 清单
-                rel = os.path.relpath(os.path.join(dp, f), ROOT).replace(os.sep, "/")
-                files.append(rel)
-    files.sort()
-    listed = {}
-    for rel in files:
-        with open(os.path.join(ROOT, rel), "rb") as fh:
-            listed[rel] = hashlib.sha256(fh.read()).hexdigest()
-    dump("meta-files.json", listed)
-    print("assets ok: files=%d" % len(files))
+    # 刷新 meta.json 的 sha256 清单（本脚本会重写 inputs/ 与 reference/ 下的文件）
+    meta_path = os.path.join(ROOT, "meta.json")
+    with open(meta_path, "r", encoding="utf-8") as fh:
+        meta = json.load(fh)
+    refreshed = 0
+    for rel in list(meta.get("files", {})):
+        fp = os.path.join(ROOT, rel)
+        if os.path.exists(fp):
+            with open(fp, "rb") as fh:
+                meta["files"][rel] = hashlib.sha256(fh.read()).hexdigest()
+            refreshed += 1
+    with open(meta_path, "w", encoding="utf-8") as fh:
+        json.dump(meta, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    print("assets ok: refreshed %d sha256 in meta.json" % refreshed)
 
 
 if __name__ == "__main__":

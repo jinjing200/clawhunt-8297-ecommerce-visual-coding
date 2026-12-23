@@ -7,10 +7,10 @@
 ```bash
 cd reference
 python3 serve.py 8000        # 等价于 python3 -m http.server 8000，带正确的 .js/.json/.svg MIME
-# 打开 http://127.0.0.1:8000/
+# 终端会打印本机访问地址（默认端口 8000），把它粘贴到浏览器打开
 ```
 
-> 必须走 `http://`：`file://` 下浏览器会拦截 `fetch('./data/*.json')` 与 ES Module。
+> 必须走 http 协议（不要直接双击 index.html）：`file://` 下浏览器会拦截 `fetch('./data/*.json')` 与 ES Module。
 
 ## 目录
 
