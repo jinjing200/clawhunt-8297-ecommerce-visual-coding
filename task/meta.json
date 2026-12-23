@@ -51,12 +51,12 @@
     "code": "MIT",
     "content": "CC-BY-4.0"
   },
-  "file_count": 46,
+  "file_count": 47,
   "files": {
     "LICENSE": "56585f6ec6f32b3895ecad9744a5abc92ad83c7344d7e07dc2bdca382fbea2ee",
-    "meta-files.json": "65b879178c4ec6745a6caaddac2c1ac25be2dfd00ee8717f697f6ab2547bc9e7",
+    "meta-files.json": "47c8501bf4182d80d916b5ff8506d1ee076e6bb6c647e3ea0c720879b150bb2d",
     "SOURCES.md": "f6ea1754b088f53afb6a25bd073e4ac23232e6227623a25b12150842c31fdfc8",
-    "README.md": "a4ef1cff2f0d3ca453b1b0e86c9058eb809fc8b46e0880037ec1222d60d967af",
+    "README.md": "b34aff30ca28fa42887e194bf2bfd0ccce998a4935de717f04422a2948ed6500",
     "rubric.md": "5948d005ce01bcec3fe40070929ec700a81818c6f6ee3edfd7e59deb3c182d22",
     "checks/negative.py": "0a5a8a2d3306d825efb72a80f3d8fa65d91f45e9e75bcdfdbe655cfc0e76b70f",
     "checks/pricing_ref.py": "222c7661b2aa7f9cb4bfa99fddc4e88aee0521acd065db41953ebe04652cac79",
@@ -76,8 +76,8 @@
     "checks/golden/checkout-1280.png": "dcad03a2885cb4fcc9003595dcd775678d793b30ce2bd70051c5eacc6e9d0608",
     "reference/index.html": "c8730d44e48b614e359a1146dfc9008cb56cf33b0b5ad2c84e15efd96b377135",
     "reference/styles.css": "c7438aedb6d085de1c7d107081e12d84e82c0fa0a3982c3d5d9c7af4d1760bd3",
-    "reference/serve.py": "6f46ffdb26bd87e8251c69814ffb92bf00b55ef069e64a9186fd0714284ca4bb",
-    "reference/README.md": "2973a212a833778ead9aff2684de35a990ade70cfcddaf9ab9fd06aefc114e3f",
+    "reference/serve.py": "f1d8924836df7c8268cc51d44f738be395ca3a96c5da15ba7b835f1b90e7ce79",
+    "reference/README.md": "dca97d8ee84c57a3610c44ac2254c39d9435d1242ab3192e1b16fad9432a9217",
     "reference/js/app.js": "77c2124179a101da0e02c2c1acd7e4b55a6c36a979cc0c1d728fe0f3c125e00e",
     "reference/js/pricing.js": "33495ced0d844ee26dfc5e9ec430ad9ee9673aae5550ab7fa6ab204ac581600e",
     "reference/data/pricing_rules.json": "b85c3f36e323083f9c95ec0ffdbb53a9b2808c90ab1fcb662d9e651a9f25a86e",
@@ -98,7 +98,8 @@
     "inputs/design-tokens.json": "23f414872a6a4132452fb93a988e9c79529d160817254278612bbe96f65f0183",
     "inputs/wireframes/checkout.svg": "969080b33bf1c3371231773bac46b99ca632a4c42ae339eb56a855181d57237e",
     "inputs/wireframes/home.svg": "402018f0a7a7c77d7c08dfce474d11f181ffd069b8f3e11db611b4b93c33d962",
-    "inputs/wireframes/pdp.svg": "a9007ac0013d72a3ba7d16fad1a91664cf8a56209c96829eef7e01acf7ffc857"
+    "inputs/wireframes/pdp.svg": "a9007ac0013d72a3ba7d16fad1a91664cf8a56209c96829eef7e01acf7ffc857",
+    "checks/requirements.txt": "d8d29d550dcec228c2894f5e3da09cba3ea227b692a38ed73fbe05f9317b1ee5"
   },
   "negative": {
     "script": "checks/negative.py",
