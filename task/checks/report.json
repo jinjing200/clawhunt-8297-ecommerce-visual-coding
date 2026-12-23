@@ -1,6 +1,6 @@
 {
   "task_no": "00018",
-  "generated_at": "2026-12-23T23:33:23+0800",
+  "generated_at": "2026-12-23T23:36:30+0800",
   "passed": 53,
   "total": 53,
   "by_group": {
@@ -46,7 +46,7 @@
       "id": "A3",
       "name": "meta.json 题号/场景与全文件 sha256 对得上",
       "ok": true,
-      "detail": "files=47 bad=[] task_no=00018 scene=电商店铺"
+      "detail": "files=45 bad=[] task_no=00018 scene=电商店铺"
     },
     {
       "group": "tree",
@@ -235,14 +235,14 @@
       "id": "F20",
       "name": "通过校验后下单：订单页金额=契约现算值、购物车清空、订单号可回读",
       "ok": true,
-      "detail": "total=102340 expected=102340 id=TW-20261223-G4Y9 badge=0"
+      "detail": "total=102340 expected=102340 id=TW-20261223-676Q badge=0"
     },
     {
       "group": "functional",
       "id": "F21",
       "name": "订单页刷新后仍在（深链可回读）",
       "ok": true,
-      "detail": "TW-20261223-G4Y9"
+      "detail": "TW-20261223-676Q"
     },
     {
       "group": "functional",
@@ -389,7 +389,7 @@
       "id": "V-checkout-768",
       "name": "截图与基线一致（checkout @ 768px）",
       "ok": true,
-      "detail": "diff=0.0004% (4/1033728 px) size_ok=True tol=0.20%"
+      "detail": "diff=0.0000% (0/1033728 px) size_ok=True tol=0.20%"
     },
     {
       "group": "visual",

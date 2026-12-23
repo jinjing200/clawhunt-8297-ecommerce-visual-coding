@@ -115,23 +115,28 @@ task/
   checks/                   自动校验：verify.py + pricing_ref.py + pngutil.py + negative.py + golden/ 基线截图
   SOURCES.md                逐件来源、作者、许可证
   LICENSE                   MIT（代码）+ CC-BY-4.0（题目文本/数据/线框/插图）
-  meta.json                 题号、场景、题型、难度、文件清单与 sha256
+  meta.json                 题号、场景、题型、难度、文件清单与 sha256（45 个文件；checks/report.json、checks/verification.txt、checks/negative.json 为运行期产物，见 manifest_excludes）
 ```
+
+## 六·补、rubric 编号与自动校验一一对应
+
+`rubric.md` 的编号就是 `checks/report.json` / `checks/verification.txt` 里 53 条自动校验的编号，可直接逐条对照：`A1–A4`（tree，四部分齐全/数据一致/meta 清单 sha256/零外链）、`D1–D6`（tokens，设计令牌与对比度）、`F1–F23`（functional）、`Q-C1–Q-C8`（quant）、`V-<scene>-<viewport>`（visual，4 场景 × 3 视口 = 12 条）。另有 3 条负例 `N-1–N-3` 与客户验收 `AC-01–AC-05` 的对应表。
 
 ## 七、怎么跑（参考成品）
 
 ```bash
 # 1) 起静态服务（零依赖，任何静态托管也能直接部署 reference/ 目录）
 cd task/reference && python3 serve.py 8000
-# 终端会打印本机访问地址（默认端口 8000）；把它粘贴到浏览器打开（必须走 http，file:// 下 fetch JSON 会被浏览器拦）
+# 浏览器打开 http://127.0.0.1:8000/  （必须走 http，file:// 下 fetch JSON 会被浏览器拦）
 
-# 2) 自动校验（另开一个终端；需要 Python 3.9+、本机 Google Chrome；
-#    先装校验脚本唯一的第三方依赖：python3 -m pip install -r checks/requirements.txt）
+# 2) 自动校验（另开一个终端；需要 Python 3.9+、playwright、本机 Google Chrome）
 cd task && python3 checks/verify.py            # 功能 + 定量 + 视觉 + 令牌，写 checks/report.json 与 checks/verification.txt
 python3 checks/verify.py --no-visual           # 只跑功能/定量/令牌
 python3 checks/negative.py              # 负例：破坏参考成品后 rubric 必须判不通过
 ```
 
+> **依赖与访问要求**：参考成品本身零依赖——任何静态服务器（`python3 -m http.server` 或 `serve.py`）或静态托管 + 任意现代浏览器即可打开，无需 Node/npm、无需安装、无需联网、无需账号或凭据；自动校验脚本另需 Python 3.9+、`pip install playwright` 与本机 Google Chrome（不下载浏览器）。唯一交付入口是公开 GitHub 仓库（clone 即可），不依赖私网、内网服务或付费素材。
+>
 > 参考成品是**零构建**的：没有打包、没有依赖安装，浏览器直接跑 ES Modules。
 > 需求里的「构建产物可直接托管」对应「把 `reference/` 目录整体丢到任意静态托管即可」，`checks/verify.py` 只用它起的静态服务器验证。
 
@@ -141,32 +146,3 @@ python3 checks/negative.py              # 负例：破坏参考成品后 rubric 
 2. 页面元素需要带上 `data-testid`（与 `checks/verify.py` 一致：`hero-title`、`product-card`、`pdp-price`、`sum-total`、`error-summary` 等）与金额 `data-cents` 整数属性。
 3. 不引入任何外部资源（外链字体/图片/CDN 一律不允许）；不收集真实个人信息（表单数据只留在本机 localStorage）。
 4. 参考成品是达标基线，不是唯一写法：任何满足 `rubric.md` 的实现都应通过。
-
-## 九、需求条目 → rubric → 自动校验项（逐条对应）
-
-> rubric 的编号（V-xx / F-xx / Q-xx）是「判据」粒度；`checks/report.json` 的编号（D1–D6 / F1–F23 / Q-C1–Q-C8 / V-*）是「脚本断言」粒度，下表把两者与第二节的 R 编号对齐，一行三列都能互查。
-
-| 需求条目（第二节） | 对应 rubric 判据（`rubric.md`） | 对应自动校验项（`checks/report.json`） |
-|---|---|---|
-| R-01 首页四区块 | F-01、V-02、V-04 | F1、D1–D6、V-home-360/768/1280 |
-| R-02 分类页排序与筛选 | F-02、F-03 | F5、F6 |
-| R-03 详情页变体联动 | F-04 | F7 |
-| R-04 数量边界 | F-06 | F10 |
-| R-05 购物车与价格明细 | F-07、F-09、Q-01–Q-04、Q-C1–Q-C8 | F11、F13、Q-C1–Q-C8 |
-| R-06 优惠券状态机 | F-11 | F15、F16 |
-| R-07 结算校验 | F-12、F-13、F-14 | F17、F18、F19 |
-| R-08 下单与订单页 | F-15、F-16 | F20、F21 |
-| R-09 深链与 404 | F-17 | F22 |
-| R-10 响应式断点 | V-01、V-03、V-06 | D1、D5、V-*（12 张截图） |
-| R-11 无障碍 | F-05、F-08、F-18、F-19 | F3、F4、F8、F9、F12、F23、D6 |
-| R-12 数据与持久化 | F-07、F-09 | F11、F21、A2 |
-
-## 十、客户 5 条验收标准的证据（交付时逐条可复核）
-
-| 客户标准 | 交付物在哪 | 复跑命令 → 期望输出 |
-|---|---|---|
-| 1. 四部分齐全，放一个目录/仓库 | 原始需求 `README.md`；输入素材 `inputs/`；参考成品 `reference/`；rubric `rubric.md`；均在本仓库 `task/` | `python3 checks/verify.py` → A1 `missing=[]`、A2 两份数据 `same`、A3 `files=47 bad=[]`、A4 `external=[]` |
-| 2. 参考成品干净环境能起、与需求逐条对应 | 见第九节对照表；`reference/` 零构建、零外链 | `cd reference && python3 serve.py 8000` → 终端打印本机地址；`python3 checks/verify.py` → `53/53 passed`（tree 4 / tokens 6 / functional 23 / quant 8 / visual 12） |
-| 3. rubric 视觉/功能/定量各有是/否判据 | `rubric.md` A（V-01–V-08）、B（F-01–F-19）、C（Q-C1–Q-C8、Q-01–Q-04），每条含观测方式 + 阈值 + 是/否 | `python3 checks/negative.py` → `all_caught: true`（3/3 破坏均判不通过） |
-| 4. 素材来源与授权（覆盖训练、允许改写） | `SOURCES.md`（逐件来源/作者/许可证）；`LICENSE`（代码 MIT + 内容 CC-BY-4.0，明写可用于 AI 模型训练与评测并允许改写） | 打开两文件即可逐件核对；无第三方图片/字体文件 |
-| 5. 指定场景与题型、不与他单重复 | `meta.json`：`task_no=00018`、`scene=电商店铺`、`type=Visual Coding 网站开发`、`difficulty=hard`；品牌与全部数据为虚构合成 | `python3 -c "import json;m=json.load(open('meta.json'));print(m['task_no'],m['scene'],m['type'],m['difficulty'])"` → `00018 电商店铺 Visual Coding 网站开发 hard` |

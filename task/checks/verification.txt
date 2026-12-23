@@ -1,8 +1,8 @@
 task #00018 自动校验记录 (verification.txt)
-时间: 2026-12-23 23:33:23 +0800
+时间: 2026-12-23 23:36:30 +0800
 环境: macOS 26.6 / Python 3.9.6 / Google Chrome 159.0.8154.113 (headless via playwright)
 命令: cd task && python3 checks/verify.py
-耗时: 45.1s
+耗时: 45.5s
 
 分组合计:
   tree        pass=4 fail=0
@@ -17,7 +17,7 @@ task #00018 自动校验记录 (verification.txt)
 [PASS] A2         reference/data 与 inputs 数据字节一致（防止两份数据漂移）
             catalog.json:same pricing_rules.json:same
 [PASS] A3         meta.json 题号/场景与全文件 sha256 对得上
-            files=47 bad=[] task_no=00018 scene=电商店铺
+            files=45 bad=[] task_no=00018 scene=电商店铺
 [PASS] A4         参考成品零外链资源（可离线/静态托管）
             external=[]
 [PASS] D1         容器最大宽度 1200px
@@ -69,9 +69,9 @@ task #00018 自动校验记录 (verification.txt)
 [PASS] F19        格式校验：手机号/邮编格式错误被拦下（2 项）
             ['请填写正确的 11 位手机号', '邮编应为 6 位数字']
 [PASS] F20        通过校验后下单：订单页金额=契约现算值、购物车清空、订单号可回读
-            total=102340 expected=102340 id=TW-20261223-G4Y9 badge=0
+            total=102340 expected=102340 id=TW-20261223-676Q badge=0
 [PASS] F21        订单页刷新后仍在（深链可回读）
-            TW-20261223-G4Y9
+            TW-20261223-676Q
 [PASS] F22        深链直达详情、未知路由 404、窄屏汉堡菜单开合（Esc 关闭）
             title=山脊滤杯 V2 404=1 toggle=True opened=true closed=True
 [PASS] F23        所有 img 有 alt；所有表单控件有 label 关联
@@ -113,7 +113,7 @@ task #00018 自动校验记录 (verification.txt)
 [PASS] V-checkout-360 截图与基线一致（checkout @ 360px）
             diff=0.0038% (30/799920 px) size_ok=True tol=0.20%
 [PASS] V-checkout-768 截图与基线一致（checkout @ 768px）
-            diff=0.0004% (4/1033728 px) size_ok=True tol=0.20%
+            diff=0.0000% (0/1033728 px) size_ok=True tol=0.20%
 [PASS] V-checkout-1280 截图与基线一致（checkout @ 1280px）
             diff=0.0000% (0/1628160 px) size_ok=True tol=0.20%
 

@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """零依赖静态服务器（只为本地验收用；任何静态托管都可以直接部署本目录）。
 
-    python3 serve.py            # 默认端口 8000，启动后终端打印本机访问地址
+    python3 serve.py            # http://127.0.0.1:8000
     python3 serve.py 8080       # 指定端口
 """
 import http.server
@@ -37,7 +37,7 @@ class Server(socketserver.ThreadingTCPServer):
 
 if __name__ == "__main__":
     with Server(("127.0.0.1", PORT), Handler) as httpd:
-        print("serving %s on port %d (open the local address printed here in a browser)" % (ROOT, PORT))
+        print("serving %s at http://127.0.0.1:%d/" % (ROOT, PORT))
         try:
             httpd.serve_forever()
         except KeyboardInterrupt:
